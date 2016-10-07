@@ -5,7 +5,7 @@ https://codepen.io/ehermanson/pen/KwKWEv
 
 <script>
 
-var url = 'https://alds.pioneer-web.com/sherlockapi/clickme/1';
+var url = '';
 
 var AJAXobj = createAjax();
 AJAXobj.onreadystatechange = function(){};
